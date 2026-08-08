@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Cards — Web Design UX/UI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="cards.css">
+</head>
+<body>
+  <div class="page">
+    <header class="page-header">
+      <h1>Sistema de Cards</h1>
+      <p>12 variações de cards para diferentes contextos de UI</p>
+    </header>
+
+    <section class="section">
+      <h2>Cards de Conteúdo</h2>
+      <div class="grid-3">
+        <article class="card card--simple">
+          <div class="card-icon">📚</div>
+          <h3 class="card-title">HTML & CSS</h3>
+          <p class="card-body">Estrutura e estilo para páginas web modernas e responsivas.</p>
+          <a href="#" class="card-link">Saiba mais →</a>
+        </article>
+
+        <article class="card card--featured">
+          <div class="card-thumb" style="background:linear-gradient(135deg,#6366f1,#8b5cf6)">
+            <span class="card-badge">⭐ Destaque</span>
+          </div>
+          <div class="card-content">
+            <span class="card-tag">JavaScript</span>
+            <h3 class="card-title">React.js Avançado</h3>
+            <p class="card-body">Hooks, Context API, performance e boas práticas.</p>
+            <div class="card-footer">
+              <span class="card-meta">📅 32 aulas</span>
+              <button class="btn btn-primary">Inscrever</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card--profile">
+          <div class="card-avatar">EP</div>
+          <h3 class="card-title">Eduardo Junior</h3>
+          <p class="card-subtitle">Professor de TI & Robótica</p>
+          <div class="card-stats">
+            <div class="stat"><strong>10+</strong><small>Anos</small></div>
+            <div class="stat"><strong>17</strong><small>Pós-Grads</small></div>
+            <div class="stat"><strong>500+</strong><small>Alunos</small></div>
+          </div>
+          <div class="card-actions">
+            <button class="btn btn-outline">Mensagem</button>
+            <button class="btn btn-primary">Seguir</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Cards de Estatística</h2>
+      <div class="grid-4">
+        <div class="card card--stat blue">
+          <div class="stat-icon">👥</div>
+          <div class="stat-info">
+            <span class="stat-value">342</span>
+            <span class="stat-label">Alunos Ativos</span>
+            <span class="stat-change up">↑ 12%</span>
+          </div>
+        </div>
+        <div class="card card--stat green">
+          <div class="stat-icon">✅</div>
+          <div class="stat-info">
+            <span class="stat-value">94%</span>
+            <span class="stat-label">Aprovação</span>
+            <span class="stat-change up">↑ 3%</span>
+          </div>
+        </div>
+        <div class="card card--stat purple">
+          <div class="stat-icon">📚</div>
+          <div class="stat-info">
+            <span class="stat-value">18</span>
+            <span class="stat-label">Cursos</span>
+            <span class="stat-change neutral">→ Estável</span>
+          </div>
+        </div>
+        <div class="card card--stat orange">
+          <div class="stat-icon">🏆</div>
+          <div class="stat-info">
+            <span class="stat-value">127</span>
+            <span class="stat-label">Certificados</span>
+            <span class="stat-change down">↓ 5%</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Efeitos Interativos</h2>
+      <div class="grid-3">
+        <div class="card card--hover-lift">
+          <div class="card-icon">🎨</div>
+          <h3 class="card-title">Efeito Lift</h3>
+          <p class="card-body">Passe o mouse para ver o efeito de elevação suave.</p>
+        </div>
+        <div class="card card--hover-glow">
+          <div class="card-icon">✨</div>
+          <h3 class="card-title">Efeito Glow</h3>
+          <p class="card-body">Brilho colorido no hover para destaque visual.</p>
+        </div>
+        <div class="card card--glass">
+          <div class="card-icon">🪟</div>
+          <h3 class="card-title">Glassmorphism</h3>
+          <p class="card-body">Efeito de vidro fosco com backdrop-filter blur.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

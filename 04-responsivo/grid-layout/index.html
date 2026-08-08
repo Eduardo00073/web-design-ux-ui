@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Grid Layout — Web Design UX/UI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="grid.css">
+</head>
+<body>
+
+  <!-- Layout Padrão: Sidebar + Main + Aside -->
+  <div class="layout-container">
+    <header class="l-header">
+      <div class="logo">🎨 EduDesign</div>
+      <nav class="l-nav">
+        <a href="#">Início</a>
+        <a href="#">Portfólio</a>
+        <a href="#">Blog</a>
+        <a href="#">Contato</a>
+      </nav>
+      <button class="btn-cta">Contratar</button>
+    </header>
+
+    <aside class="l-sidebar">
+      <h3>Categorias</h3>
+      <ul>
+        <li><a href="#">UI Design</a></li>
+        <li><a href="#">UX Research</a></li>
+        <li><a href="#">CSS Avançado</a></li>
+        <li><a href="#">Animações</a></li>
+        <li><a href="#">Responsivo</a></li>
+      </ul>
+    </aside>
+
+    <main class="l-main">
+      <h1>Layouts com CSS Grid</h1>
+      <p>CSS Grid é o sistema de layout 2D mais poderoso do CSS moderno.
+         Permite criar layouts complexos com código limpo e semântico.</p>
+
+      <!-- Grid de artigos -->
+      <div class="articles-grid">
+        <article class="article-card featured">
+          <span class="badge">Destaque</span>
+          <h2>CSS Grid — Guia Completo 2024</h2>
+          <p>Aprenda grid-template-areas, repeat(), auto-fill e muito mais.</p>
+          <a href="#">Ler artigo →</a>
+        </article>
+        <article class="article-card">
+          <h2>Flexbox vs Grid</h2>
+          <p>Quando usar cada um? Guia definitivo para decisão.</p>
+          <a href="#">Ler →</a>
+        </article>
+        <article class="article-card">
+          <h2>Container Queries</h2>
+          <p>O futuro do design responsivo baseado no container.</p>
+          <a href="#">Ler →</a>
+        </article>
+        <article class="article-card">
+          <h2>Subgrid</h2>
+          <p>Alinhamento perfeito de elementos filhos em grids pai.</p>
+          <a href="#">Ler →</a>
+        </article>
+      </div>
+    </main>
+
+    <aside class="l-widget">
+      <div class="widget">
+        <h3>Projeto Recente</h3>
+        <div class="project-thumb"></div>
+        <p>Dashboard Analytics — React + D3.js</p>
+      </div>
+      <div class="widget">
+        <h3>Skills</h3>
+        <div class="skill"><span>CSS Grid</span><div class="bar" style="width:95%"></div></div>
+        <div class="skill"><span>Flexbox</span><div class="bar" style="width:90%"></div></div>
+        <div class="skill"><span>React</span><div class="bar" style="width:80%"></div></div>
+      </div>
+    </aside>
+
+    <footer class="l-footer">
+      <p>© 2024 EduDesign — Eduardo Junior | Jales, SP</p>
+    </footer>
+  </div>
+
+</body>
+</html>

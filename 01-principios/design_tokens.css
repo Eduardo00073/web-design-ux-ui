@@ -1,0 +1,88 @@
+/* =================================================================
+ * DESIGN TOKENS — Sistema de Design Profissional
+ * ================================================================= */
+:root {
+  /* Cores Primárias */
+  --color-primary-50:  hsl(238, 100%, 96%);
+  --color-primary-100: hsl(238,  96%, 91%);
+  --color-primary-300: hsl(238,  93%, 73%);
+  --color-primary-500: hsl(238,  84%, 57%);
+  --color-primary-700: hsl(238,  72%, 41%);
+  --color-primary-900: hsl(238,  63%, 28%);
+
+  /* Acento */
+  --color-accent-400: hsl(322, 93%, 62%);
+  --color-accent-500: hsl(322, 86%, 55%);
+
+  /* Neutros */
+  --color-gray-50:  hsl(220, 20%, 97%);
+  --color-gray-200: hsl(220, 16%, 87%);
+  --color-gray-500: hsl(220, 10%, 50%);
+  --color-gray-700: hsl(220, 14%, 28%);
+  --color-gray-900: hsl(220, 18%, 11%);
+  --color-gray-950: hsl(220, 20%,  7%);
+
+  /* Semânticos */
+  --color-success: hsl(142, 71%, 45%);
+  --color-warning: hsl( 38, 92%, 50%);
+  --color-error:   hsl(  0, 84%, 60%);
+  --color-info:    hsl(199, 89%, 48%);
+
+  /* Tipografia */
+  --font-sans:  'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono:  'JetBrains Mono', 'Fira Code', monospace;
+
+  /* Escala de Texto (Major Third 1.25) */
+  --text-xs:   0.64rem;
+  --text-sm:   0.80rem;
+  --text-base: 1.00rem;
+  --text-md:   1.25rem;
+  --text-lg:   1.56rem;
+  --text-xl:   1.95rem;
+  --text-2xl:  2.44rem;
+  --text-3xl:  3.05rem;
+
+  /* Fluida */
+  --text-fluid-sm:   clamp(0.8rem, 1.5vw, 1rem);
+  --text-fluid-base: clamp(1rem,   2vw,   1.25rem);
+  --text-fluid-xl:   clamp(2rem,   5vw,   3.5rem);
+
+  /* Espaçamento */
+  --space-1:  0.25rem;
+  --space-2:  0.50rem;
+  --space-4:  1.00rem;
+  --space-6:  1.50rem;
+  --space-8:  2.00rem;
+  --space-12: 3.00rem;
+  --space-16: 4.00rem;
+  --space-24: 6.00rem;
+
+  /* Border Radius */
+  --radius-sm:   0.25rem;
+  --radius-md:   0.50rem;
+  --radius-lg:   0.75rem;
+  --radius-xl:   1.00rem;
+  --radius-2xl:  1.50rem;
+  --radius-full: 9999px;
+
+  /* Sombras */
+  --shadow-sm:  0 1px 2px 0 rgb(0 0 0/0.05);
+  --shadow-md:  0 4px 6px -1px rgb(0 0 0/0.1), 0 2px 4px -2px rgb(0 0 0/0.1);
+  --shadow-lg:  0 10px 15px -3px rgb(0 0 0/0.1), 0 4px 6px -4px rgb(0 0 0/0.1);
+  --shadow-xl:  0 20px 25px -5px rgb(0 0 0/0.1), 0 8px 10px -6px rgb(0 0 0/0.1);
+  --shadow-primary: 0 8px 30px hsl(238 84% 57% / 0.3);
+  --shadow-accent:  0 8px 30px hsl(322 86% 55% / 0.3);
+
+  /* Transições */
+  --duration-normal: 200ms;
+  --ease-out:    cubic-bezier(0, 0, 0.2, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --transition-all: all 200ms cubic-bezier(0.4,0,0.2,1);
+
+  /* Z-Index */
+  --z-dropdown: 100;
+  --z-sticky:   200;
+  --z-modal:    400;
+  --z-toast:    500;
+  --z-tooltip:  600;
+}
