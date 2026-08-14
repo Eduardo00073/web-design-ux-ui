@@ -43,3 +43,16 @@ Abra os arquivos `.html` no navegador para ver os exemplos práticos. Leia os gu
 ---
 
 <p align="center"><i>Material didático desenvolvido como Professor de Programação, Informática e Robótica, com pós-graduação em UX/UI Design.</i></p>
+
+
+---
+
+## ⭐ Gostou do projeto?
+
+Se este guia te ajudou, deixe uma estrela — isso ajuda outras pessoas a encontrarem o repositório.
+
+### 🔗 Outros projetos relacionados
+
+🌐 [HTML/CSS Fundamentos](https://github.com/Eduardo00073/html-css-fundamentos) — fundamentos de HTML5 e CSS3 moderno, com Flexbox e Grid.
+
+🤖 [Nano Web Agent](https://github.com/Eduardo00073/nano-web-agent) — agente de IA autônomo para automação de navegador.
